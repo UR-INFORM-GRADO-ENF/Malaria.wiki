@@ -1,6 +1,6 @@
 Articulo 1:
 Resumen:
-LINK:
+LINK: 
 
 Articulo 2:
 Resumen:
