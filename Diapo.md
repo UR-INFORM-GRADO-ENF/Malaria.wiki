@@ -1,0 +1,1 @@
+Capturas de pantalla y explicación de ellas.
