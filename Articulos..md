@@ -1,3 +1,0 @@
-[Prevención de la malaria en los viajes internacionales](http://www.elsevier.es/es-revista-enfermedades-infecciosas-microbiologia-clinica-28-articulo-prevencion-malaria-los-viajes-internacionales-S0213005X03729310?redirectNew=true)
-
-[Estudio y resultados](http://www.codem.es/Adjuntos/CODEM/Documentos/Informaciones/Publico/440fa1be-487e-4e7e-bd08-b573c84db01e/ba513a16-77ff-47ab-8a94-1421430b0948/2065f567-2d1e-441c-b71e-c3344e8c686f/2065f567-2d1e-441c-b71e-c3344e8c686f.pdf)
