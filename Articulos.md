@@ -2,6 +2,8 @@
 * Resumen: La malaria es una enfermedad infecciosa causada por protozoos del género Plasmodium. A pesar de los esfuerzos realizados en las últimas décadas, aún es una enfermedad presente en 91 países. El complejo ciclo de vida del parásito y la aparición de resistencias frente a los fármacos tradicionalmente usados, entre otros factores, suponen un reto en la tarea de acabar con la enfermedad. Los estudios realizados con nanopartículas demuestran que estas ofrecen una prometedora alternativa a los tratamientos tradicionales. En esta revisión, se muestran ejemplos recientes que demuestran que la nanotecnología es una herramienta que puede ser de gran ayuda en el desarrollo de tratamientos, vacunas y métodos de cribado de nuevos fármacos contra la malaria, así como nuevas formas de controlar al vector.
 * LINK: https://dialnet.unirioja.es/servlet/articulo?codigo=6065329
 
+https://github.com/UR-INFORM-GRADO-ENF/Malaria/blob/master/ARTICULO%201.pdf
+
 2. Articulo: Actualización en el diagnóstico y tratamiento de la malaria
 * Resumen: En los últimos anos ˜ estamos asistiendo a un aumento de la inmigración, de los ninos ˜
 viajeros y de adopción internacional, lo cual ha favorecido el resurgimiento de la malaria. Dado
