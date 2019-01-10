@@ -1,0 +1,1 @@
+Estas 3 diapositivas, hablan sobre como se trasmite el parasito en el cuerpo después de la picadura
