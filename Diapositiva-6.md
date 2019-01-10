@@ -1,0 +1,1 @@
+La diapositiva 6 habla sobre la prevención,; es decir, como evitar la picadura del mosquito
