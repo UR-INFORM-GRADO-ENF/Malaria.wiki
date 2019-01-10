@@ -1,0 +1,1 @@
+EN esta segunda diapositiva, se explican los lugares más peligrosos o donde mas casos de malaria han habido
