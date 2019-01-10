@@ -1,5 +1,7 @@
 [Imagen de la diapositiva 6](https://github.com/UR-INFORM-GRADO-ENF/Malaria/blob/master/DIAPOSITIVA%206.png)
 
+[Imagen de la diapositiva 7](https://github.com/UR-INFORM-GRADO-ENF/Malaria/blob/master/DIAPOSITIVA%207.png)
+
 En función del destino, el turista que decide visitar un país o zona endémica de malaria, un profesional sanitario le hara la elección y prescripción de un antipalúdico, teniendo en cuenta varios parámetros:
 El estado de salud del paciente, el país de destino, la zona geográfica a visitar, la altitud, la duración de la estancia, la época del viaje (estaciones lluviosas o secas), o el núcleo urbano de residencia temporal del turista. 
 Todos estos datos marcarán el tratamiento (si se llegara a necesitar) recomendado para cada persona.
