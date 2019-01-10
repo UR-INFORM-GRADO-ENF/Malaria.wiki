@@ -12,6 +12,7 @@ las nuevas recomendaciones siguiendo las directrices de las principales guías d
 CDC).
 * LINK: http://apps.elsevier.es/watermark/ctl_servlet?_f=10&pident_articulo=90186345&pident_usuario=0&pcontactid=&pident_revista=37&ty=90&accion=L&origen=elsevier&web=www.elsevier.es&lan=es&fichero=37v78n02a90186345pdf001.pdf
 
+https://github.com/UR-INFORM-GRADO-ENF/Malaria/blob/master/ARTICULO%202.pdf
 
 3. Articulo: Prevención de la malaria en los viajes internacionales
 * Resumen: La malaria representa para los viajeros la primera causa infecciosa de riesgo de complicaciones graves y muerte. Su adquisición durante un viaje depende de la zona geográfica visitada, la especie parasitaria predominante, la frecuencia de resistencia a los antipalúdicos y de la realización de las medidas de prevención. A la espera de una vacuna, la estrategia de prevención descansa en la información al viajero, el uso de medidas barrera que limiten las picaduras de los vectores, la toma de quimioprofilaxis de manera adecuada y la posibilidad del autodiagnóstico y autotratamiento. La elección de la pauta de quimioprofilaxis ha de hacerse de manera individualizada, ya que ninguna pauta garantiza un 100% de protección y ninguna está exenta de efectos tóxicos secundarios o contraindicaciones. Doxiciclina, atovacuona-proguanil y mefloquina son los fármacos más eficaces; mientras que atovacuona-proguanil y doxiciclina son los que con menos frecuencia producen efectos secundarios graves.
